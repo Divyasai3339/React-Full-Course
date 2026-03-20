@@ -29,3 +29,10 @@ git push --set-upstream origin lession-5
 
 
 git add .
+git commit -m "6"
+git branch (list of all branches here)
+git branch lession-6 (creating a branch here)
+git checkout lession-6 (change branch here)
+git push --set-upstream origin lession-6
+
+
