@@ -1,0 +1,26 @@
+--------------
+git init
+git add .
+git commit -m "2"
+git remote add origin https://github.com/Divyasai3339/React-Full-Course.git 
+git push 
+
+
+git remote add origin https://github.com/Divyasai3339/React-Full-Course.git
+git push --set-upstream origin lession-2
+
+-------------
+
+
+
+git push --set-upstream origin lession-3
+
+
+git add .
+git commit -m "4"
+git push --set-upstream origin lession-4
+
+
+
+
+

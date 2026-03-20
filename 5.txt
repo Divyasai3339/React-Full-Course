@@ -1,0 +1,7 @@
+
+App.js (Root Component)
+-------------------------------------
+|             |                    |
+Navbar.js     BlogDetails.js   Sidebar.js
+                                    |
+                    categories.js <--------> Tags.js
