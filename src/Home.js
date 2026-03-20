@@ -1,31 +1,21 @@
+import { useState } from "react";
+
 const Home = () => {
+    // let name = "Ram"
+    const [name, setName] = useState('Hanuman');
+    const [age, setAge] = useState(25);
 
-    const handleClick = (e) => {
-        console.log("Hello, ninjas", e);
+    const handleClick = () => {
+        // name = "Jai sri ram";
+        // console.log(name);
+        setName('Jai Sri Ram');
+        setAge('∞')
     }
-
-    const handleClickAgain = (name, e) => {
-        console.log('Jai ' + name, e.target);
-    }
-
     return ( 
         <div className="home">
-            <h2>HomePage</h2>
-            {/* <button onClick={handleClick()}>Click me</button> */}
-            {/* auto call above line */}
-
+            <h2>Homepage</h2>
+            <p>{name} is {age} years old</p>
             <button onClick={handleClick}>Click me</button>
-            {/* <button onClick={()=>{console.log('Hello')}}>Click me (same)</button> */}
-
-
-
-            <br /><br /><br />
-            {/* <button onClick={ () => {
-                handleClickAgain('Sri Ram')
-            }}>Click me Again</button> */}
-                {/* above and below button same */}
-            <button onClick={ (e) => handleClickAgain('Sri Ram', e) }>Click me Again</button>
-
         </div>
      );
 }
