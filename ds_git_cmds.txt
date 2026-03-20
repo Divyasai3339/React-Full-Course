@@ -36,3 +36,9 @@ git checkout lession-6 (change branch here)
 git push --set-upstream origin lession-6
 
 
+git add .
+git commit -m "7 buttons"
+git branch lession-7
+git checkout lession-7
+git push --set-upstream origin lession-7
+
