@@ -47,3 +47,16 @@ git commit -m "8 useState Hook"
 git branch lession-8
 git checkout lession-8
 git push --set-upstream origin lession-8
+
+
+git add .
+git commit -m "8 useState Hook "
+git branch lession-8
+git checkout lession-8
+git push --set-upstream origin lession-8
+
+git add .
+git commit -m "10 using map method (list) "
+git branch lession-10
+git checkout lession-10
+git push --set-upstream origin lession-10

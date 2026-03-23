@@ -1,21 +1,20 @@
 import { useState } from "react";
 
 const Home = () => {
-    // let name = "Ram"
-    const [name, setName] = useState('Hanuman');
-    const [age, setAge] = useState(25);
-
-    const handleClick = () => {
-        // name = "Jai sri ram";
-        // console.log(name);
-        setName('Jai Sri Ram');
-        setAge('∞')
-    }
+    const [blogs, setBlogs] = useState([
+        {title: 'My new Website', body: 'lorem ipsum...', author: 'Ram', id:1 },
+        {title: 'My new Website2', body: 'lorem ipsum...', author: 'Seetha', id:2 },
+        {title: 'My new Website3', body: 'lorem ipsum...', author: 'Lakshman', id:3 },
+        {title: 'My new Website4', body: 'lorem ipsum...', author: 'Hanuman', id:3 },
+    ]);
     return ( 
         <div className="home">
-            <h2>Homepage</h2>
-            <p>{name} is {age} years old</p>
-            <button onClick={handleClick}>Click me</button>
+            {blogs.map( (blogs )=> (
+                <div className="blog-preview" key={blogs.id}>
+                    <h2> {blogs.title} </h2>
+                    <p>Written by {blogs.author} </p>
+                </div>
+            ) )}
         </div>
      );
 }
