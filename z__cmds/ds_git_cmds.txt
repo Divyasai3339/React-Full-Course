@@ -112,3 +112,10 @@ git branch lession-16
 git checkout lession-16
 git push --set-upstream origin lession-16  ==== or ===== git push -u origin lession-16
 
+
+
+git add .
+git commit -m "17 Fetching Data with useEffect "   ---- or ---- git commit -a -m "17"
+git branch lession-17
+git checkout lession-17
+git push --set-upstream origin lession-17  ==== or ===== git push -u origin lession-17
