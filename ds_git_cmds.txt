@@ -60,3 +60,13 @@ git commit -m "10 using map method (list) "
 git branch lession-10
 git checkout lession-10
 git push --set-upstream origin lession-10
+
+
+git add .
+
+git commit -m "11 props (list) "   ---- or ---- git commit -a -m "your message"
+
+
+git branch lession-11
+git checkout lession-11
+git push --set-upstream origin lession-11
