@@ -81,3 +81,10 @@ git checkout lession-12
 git push --set-upstream origin lession-11  ==== or ===== git push -u origin lession-12
 
 
+
+git add .
+git commit -m "13 Functions as Props (delete an item) "   ---- or ---- git commit -a -m "13"
+git branch lession-13
+git checkout lession-13
+git push --set-upstream origin lession-11  ==== or ===== git push -u origin lession-13
+

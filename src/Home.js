@@ -9,10 +9,16 @@ const Home = () => {
         {title: 'My new Website4', body: 'lorem ipsum...', author: 'Hanuman', id:4 },
         {title: 'Web dev top tips', body: 'lorem ipsum test...', author: 'Ram', id:5 },
     ]);
+
+    
+    const handleDelete = (id) => {
+        const newBlogs = blogs.filter(blog => blog.id !== id);
+        setBlogs(newBlogs);
+    }
+
     return ( 
         <div className="home">
-            <BlogList blogs={blogs} title="All Blogs...!" />
-            <BlogList blogs={blogs.filter( (blog)=> blog.author === "Ram" )} title="Ram's Blogs" />
+            <BlogList blogs={blogs} title="All Blogs...!" handleDelete={handleDelete} />
         </div>
      );
 }
