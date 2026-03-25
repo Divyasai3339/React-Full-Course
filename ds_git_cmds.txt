@@ -62,11 +62,22 @@ git checkout lession-10
 git push --set-upstream origin lession-10
 
 
+
 git add .
 
 git commit -m "11 props (list) "   ---- or ---- git commit -a -m "your message"
 
-
 git branch lession-11
 git checkout lession-11
-git push --set-upstream origin lession-11
+git push --set-upstream origin lession-11  ==== or ===== git push -u origin lession-11
+
+
+
+
+git add .
+git commit -m "12 props (list) "   ---- or ---- git commit -a -m " reusing components 12"
+git branch lession-12
+git checkout lession-12
+git push --set-upstream origin lession-11  ==== or ===== git push -u origin lession-12
+
+
