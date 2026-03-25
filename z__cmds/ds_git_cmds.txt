@@ -103,3 +103,12 @@ git commit -m "15 useEffect Dependencies "   ---- or ---- git commit -a -m "15"
 git branch lession-15
 git checkout lession-15
 git push --set-upstream origin lession-15  ==== or ===== git push -u origin lession-15
+
+
+
+git add .
+git commit -m "16 Using JSON Server "   ---- or ---- git commit -a -m "16"
+git branch lession-16
+git checkout lession-16
+git push --set-upstream origin lession-16  ==== or ===== git push -u origin lession-16
+

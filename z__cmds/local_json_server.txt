@@ -1,0 +1,34 @@
+
+
+
+// here using local server below steps
+------------------------------------------
+npx json-server --watch data/db.json --port 8000
+npx json-server --watch data/db.json --port 8888
+
+
+
+PS F:\           npx json-server --watch data/db.json --port 8888
+--watch/-w can be omitted, JSON Server 1+ watches for file changes by default
+JSON Server started on PORT :8888
+Press CTRL-C to stop
+Watching data/db.json...
+
+♡( ◡‿◡ )
+
+Index:
+http://localhost:8888/
+
+Static files:
+Serving ./public directory if it exists
+
+Endpoints:
+http://localhost:8888/blogs
+
+
+
+
+
+
+
+
