@@ -10,6 +10,7 @@ const Home = () => {
         {title: 'Web dev top tips', body: 'lorem ipsum test...', author: 'Ram', id:5 },
     ]);
 
+    const [name, setName] = useState('Ram');
     
     const handleDelete = (id) => {
         const newBlogs = blogs.filter(blog => blog.id !== id);
@@ -18,12 +19,15 @@ const Home = () => {
 
     useEffect( () =>{
         console.log("use Effect ran")
-        console.log(blogs);
-    });
+        console.log(name);
+    }, [name]);
 
     return ( 
         <div className="home">
             <BlogList blogs={blogs} title="All Blogs...!" handleDelete={handleDelete} />
+
+            <button onClick={ () => setName('Seetha') }>change name</button>
+            <p>{ name } </p>
         </div>
      );
 }
