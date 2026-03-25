@@ -119,3 +119,11 @@ git commit -m "17 Fetching Data with useEffect "   ---- or ---- git commit -a -m
 git branch lession-17
 git checkout lession-17
 git push --set-upstream origin lession-17  ==== or ===== git push -u origin lession-17
+
+
+
+git add .
+git commit -m "18 Conditional Loading message (Conditional Templates)"   ---- or ---- git commit -a -m "18"
+git branch lession-18
+git checkout lession-18
+git push --set-upstream origin lession-18  ==== or ===== git push -u origin lession-18
