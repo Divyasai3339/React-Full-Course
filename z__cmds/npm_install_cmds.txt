@@ -6,7 +6,7 @@ npm install react-router-dom@5
     below the module working on @5 version here
     import { BrowserRouter as Router, Route, Switch  } from 'react-router-dom/cjs/react-router-dom.min';
 
-
+----------------------------------------------------------------------------------------------------------------------
 
     // packages here vesion 7
              "react-router-dom": "^7.13.2",
