@@ -1,4 +1,9 @@
 
 
 npm install react-router-dom@version
-npm install react-router-dom 
+
+npm install react-router-dom@5
+    below the module working on @5 version here
+    import { BrowserRouter as Router, Route, Switch  } from 'react-router-dom/cjs/react-router-dom.min';
+
+
