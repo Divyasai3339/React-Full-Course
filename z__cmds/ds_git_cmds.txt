@@ -127,3 +127,10 @@ git commit -m "18 Conditional Loading message (Conditional Templates)"   ---- or
 git branch lession-18
 git checkout lession-18
 git push --set-upstream origin lession-18  ==== or ===== git push -u origin lession-18
+
+
+git add .
+git commit -m "19 Handing Fetch Errors (Handling Error)"   ---- or ---- git commit -a -m "19"
+git branch lession-19
+git checkout lession-19
+git push --set-upstream origin lession-19  ==== or ===== git push -u origin lession-19
