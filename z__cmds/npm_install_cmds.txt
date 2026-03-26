@@ -7,3 +7,25 @@ npm install react-router-dom@5
     import { BrowserRouter as Router, Route, Switch  } from 'react-router-dom/cjs/react-router-dom.min';
 
 
+
+    // packages here vesion 7
+             "react-router-dom": "^7.13.2",
+
+    index.js /// changed
+            import { BrowserRouter } from 'react-router-dom';
+            <BrowserRouter>
+            <App />
+            </BrowserRouter>
+
+    App.js /// changes
+            import { Routes, Route } from 'react-router-dom';
+                <div className="App">
+                <Navbar />
+                <div className='content'>
+                    <Routes>
+                    <Route path='/' element={<Home />} />
+                    <Route path='/create' element={<Create />} />
+                    </Routes>
+                </div>
+                </div>
+
