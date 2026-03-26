@@ -7,10 +7,11 @@ const useFetch = (url) => {
     const [error, setError] = useState(null);
 
     useEffect( () =>{
-      const abortCont = new AbortController();
+      // const abortCont = new AbortController(); // useEffect cleanup
 
       setTimeout( () => {
-        fetch(url, { signal : abortCont.signal })
+        fetch(url)
+        // fetch(url, { signal : abortCont.signal }) // useEffect cleanup
           .then(res => {
             // console.log(res)
             if(!res.ok){
@@ -25,16 +26,21 @@ const useFetch = (url) => {
                   setError(null);
           })
           .catch((err) => {
-            if(err.name === 'AbortError'){
-              console.log('fetch aborted');
-            }else {
-              // console.log(err.message);
+            // if(err.name === 'AbortError'){
+            //   console.log('fetch aborted');
+            // }else {
+            //   // console.log(err.message);
+            //   setIsPending(false);
+            //   setError(err.message);
+            // }   // useEffect cleanup
+
+               console.log(err.message);
               setIsPending(false);
               setError(err.message);
-            }
+            
           })
       },1000); // loading msg
-      return () => abortCont.abort();
+      // return () => abortCont.abort(); // useEffect cleanup
       // return () => console.log('cleanup');
     }, [url]);
 
@@ -45,5 +51,4 @@ export default useFetch;
 
 
 //  not required now ( useEffect cleanup ) below link if required
-
 // https://youtu.be/aKOQtGLT-Yk?si=6HlMm1ndG8nx0DK-
