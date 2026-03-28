@@ -200,3 +200,11 @@ git checkout lession-25
 git add .
 git commit -m "25 Route Parameters"   ---- or ---- git commit -a -m "25"
 git push --set-upstream origin lession-25  ==== or ===== git push -u origin lession-25
+
+
+
+git branch lession-26
+git checkout lession-26
+git add .
+git commit -m "26 Re-using a Custom Hook"   ---- or ---- git commit -a -m "26"
+git push --set-upstream origin lession-26  ==== or ===== git push -u origin lession-26
