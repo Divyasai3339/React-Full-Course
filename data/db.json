@@ -1,16 +1,28 @@
 {
-    "blogs": [
-        {
-            "title": "My First Blog",
-            "body": "Rama Navami is not only a celebration of the birth of Lord Rama but also holds deep spiritual significance in Hindu tradition. The festival underscores the ideals of dharma (righteousness), devotion, and the pursuit of truth, as exemplified by Rama's life. According to Dr. Yatendra Sharma, \"Rama Navami inspires devotees to reflect on the virtues of Lord Rama and encourages the practice of humility, compassion, and adherence to one's duties, serving as a reminder to lead a life guided by moral principles.\"[20] The observance of Rama Navami, through fasting, recitation of scriptures, and community celebrations, is seen as an opportunity for spiritual renewal and the strengthening of ethical values within society.",
-            "author": "Ram",
-            "id": 1
-        },
-        {
-            "title": "Opening Party!",
-            "body": "Why do we use it?\nIt is long established fact that a reader will be distracted ",
-            "author": "Vishnu",
-            "id": 2
-        }
-    ]
+  "blogs": [
+    {
+      "title": "My First Blog",
+      "body": "Rama Navami is not only a celebration of the birth of Lord Rama but also holds deep spiritual significance in Hindu tradition. The festival underscores the ideals of dharma (righteousness), devotion, and the pursuit of truth, as exemplified by Rama's life. According to Dr. Yatendra Sharma, \"Rama Navami inspires devotees to reflect on the virtues of Lord Rama and encourages the practice of humility, compassion, and adherence to one's duties, serving as a reminder to lead a life guided by moral principles.\"[20] The observance of Rama Navami, through fasting, recitation of scriptures, and community celebrations, is seen as an opportunity for spiritual renewal and the strengthening of ethical values within society.",
+      "author": "Ram",
+      "id": "1"
+    },
+    {
+      "title": "Opening Party!",
+      "body": "Why do we use it?\nIt is long established fact that a reader will be distracted ",
+      "author": "Vishnu",
+      "id": "2"
+    },
+    {
+      "id": "6af2",
+      "title": "title1",
+      "body": "body1",
+      "author": "siva"
+    },
+    {
+      "id": "0d8a",
+      "title": "title2",
+      "body": "body2",
+      "author": "ram"
+    }
+  ]
 }
