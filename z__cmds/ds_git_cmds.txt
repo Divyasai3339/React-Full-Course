@@ -232,3 +232,11 @@ git add .
 git commit -m "29 Sending POST Requests (Making a POST Request)"   ---- or ---- git commit -a -m "29"
 git push --set-upstream origin lession-29  ==== or ===== git push -u origin lession-29
 
+
+
+git branch lession-30
+git checkout lession-30
+git add .
+git commit -m "30 Programmatic Redirects"   ---- or ---- git commit -a -m "30"
+git push --set-upstream origin lession-30  ==== or ===== git push -u origin lession-30
+
