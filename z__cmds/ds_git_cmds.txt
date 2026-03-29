@@ -245,6 +245,15 @@ git push --set-upstream origin lession-30  ==== or ===== git push -u origin less
 git branch lession-31
 git checkout lession-31
 git add .
-git commit -m "31 Delete blogs( DELETE Request)"   ---- or ---- git commit -a -m "31"
+git commit -m "31 Delete blogs (DELETE Request)"   ---- or ---- git commit -a -m "31"
 git push --set-upstream origin lession-31  ==== or ===== git push -u origin lession-31
+
+
+
+
+git branch lession-32
+git checkout lession-32
+git add .
+git commit -m "32 404 Pages & Next Steps "   ---- or ---- git commit -a -m "32"
+git push --set-upstream origin lession-32  ==== or ===== git push -u origin lession-32
 
