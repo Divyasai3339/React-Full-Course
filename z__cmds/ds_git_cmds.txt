@@ -240,3 +240,11 @@ git add .
 git commit -m "30 Programmatic Redirects"   ---- or ---- git commit -a -m "30"
 git push --set-upstream origin lession-30  ==== or ===== git push -u origin lession-30
 
+
+
+git branch lession-31
+git checkout lession-31
+git add .
+git commit -m "31 Delete blogs( DELETE Request)"   ---- or ---- git commit -a -m "31"
+git push --set-upstream origin lession-31  ==== or ===== git push -u origin lession-31
+
